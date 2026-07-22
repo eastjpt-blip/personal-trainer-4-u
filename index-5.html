@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Consistency Built offers practical training that works for real life. Explore strength, fat-loss, home, and gym options.">
+  <meta name="robots" content="index,follow">
+  <title>Consistency Built | Training That Works for Real Life</title>
+  <style>
+    :root{
+      --ink:#071018;
+      --navy:#0d2233;
+      --teal:#16d6b0;
+      --mint:#b6ffe9;
+      --paper:#f5f3ed;
+      --white:#fff;
+      --muted:#a9bac5;
+      --line:rgba(255,255,255,.12);
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;background:var(--ink);color:var(--white);
+      font-family:Arial,Helvetica,sans-serif;line-height:1.55;
+      overflow-x:hidden;
+    }
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .announcement{
+      background:var(--teal);color:#03221b;text-align:center;font-weight:800;
+      font-size:.76rem;letter-spacing:.11em;padding:.62rem 1rem;
+    }
+    .wrap{max-width:1180px;margin:auto;padding-left:24px;padding-right:24px}
+    .nav{
+      min-height:76px;display:flex;align-items:center;justify-content:space-between;
+      gap:20px;border-bottom:1px solid var(--line);
+    }
+    .brand{display:flex;align-items:center;gap:.75rem;font-weight:900;letter-spacing:.08em}
+    .mark{
+      display:grid;place-items:center;width:40px;height:40px;background:var(--teal);
+      color:#05251e;font-size:1.05rem;font-weight:900;transform:skew(-7deg);
+    }
+    .nav-links{display:flex;gap:1.5rem;color:#c7d1d8;font-size:.9rem}
+    .nav-links a:hover{color:var(--teal)}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;border:0;
+      font-weight:900;cursor:pointer;min-height:48px;padding:.9rem 1.2rem;
+      transition:.18s ease;text-align:center;
+    }
+    .btn-primary{background:var(--teal);color:#05251e;box-shadow:7px 7px 0 rgba(22,214,176,.18)}
+    .btn-primary:hover{transform:translate(-2px,-2px);box-shadow:10px 10px 0 rgba(22,214,176,.18)}
+    .btn-outline{border:1px solid rgba(255,255,255,.32);background:transparent;color:white}
+    .btn-outline:hover{border-color:var(--teal);color:var(--teal)}
+    .hero{
+      min-height:675px;display:grid;grid-template-columns:1.06fr .94fr;
+      gap:48px;align-items:center;padding-top:70px;padding-bottom:85px;position:relative;
+    }
+    .hero:before{
+      content:"";position:absolute;inset:0;z-index:-1;
+      background-image:
+        linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),
+        linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);
+      background-size:48px 48px;
+      mask-image:linear-gradient(to bottom,black,transparent 90%);
+    }
+    .eyebrow{color:var(--teal);font-weight:900;font-size:.8rem;letter-spacing:.17em;margin:0 0 1rem}
+    h1,h2,h3{margin:0;text-transform:uppercase;line-height:.95}
+    h1{font-size:clamp(4rem,8vw,7rem);letter-spacing:-.045em;overflow-wrap:anywhere}
+    h1 span{color:var(--teal)}
+    .hero-copy>p:not(.eyebrow){max-width:680px;color:#bdcbd3;font-size:1.08rem;margin:1.6rem 0}
+    .hero-actions{display:flex;gap:1rem;flex-wrap:wrap}
+    .micro{margin-top:2rem;color:#8ea2ae;font-size:.82rem}
+    .visual{position:relative;height:490px}
+    .disc{
+      position:absolute;width:420px;height:420px;border-radius:50%;right:-30px;top:15px;
+      background:radial-gradient(circle at 35% 30%,#46f3d0 0,#16d6b0 28%,#0a5c51 56%,transparent 72%);
+    }
+    .program-card{
+      position:absolute;width:330px;min-height:415px;right:75px;top:48px;
+      background:linear-gradient(145deg,#f7f5ef,#dfe6e3);color:#071018;
+      padding:34px;transform:rotate(4deg);box-shadow:0 38px 90px rgba(0,0,0,.48);
+      overflow:hidden;
+    }
+    .program-card:before{
+      content:"";position:absolute;width:150px;height:150px;border:26px solid var(--teal);
+      border-radius:50%;right:-64px;top:-58px;
+    }
+    .program-card small{font-weight:900;letter-spacing:.14em;color:#425a64}
+    .program-card h2{font-size:3.65rem;margin-top:3.4rem;position:relative}
+    .program-card h2 em{font-style:normal;color:#08705f}
+    .program-card p{font-size:.72rem;font-weight:900;letter-spacing:.1em;margin-top:2rem}
+    .card-stripe{position:absolute;left:0;right:0;bottom:0;height:25px;background:#102a43}
+    .proof{
+      display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);
+      border-bottom:1px solid var(--line);background:#091722;
+    }
+    .proof div{text-align:center;padding:1.25rem .8rem;font-weight:800;letter-spacing:.08em;color:#aebdc6;font-size:.82rem}
+    section.block{padding-top:100px;padding-bottom:100px}
+    .heading{max-width:780px;margin-bottom:3rem}
+    .heading h2{font-size:clamp(3rem,6vw,5rem);letter-spacing:-.025em}
+    .heading p:last-child{color:var(--muted);font-size:1.05rem}
+    .goal-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+    .goal{
+      width:100%;min-height:190px;padding:1.5rem;text-align:left;background:#0b1b27;
+      border:1px solid var(--line);color:white;cursor:pointer;position:relative;overflow:hidden;
+    }
+    .goal:after{
+      content:"";position:absolute;width:110px;height:110px;border:18px solid rgba(22,214,176,.08);
+      border-radius:50%;right:-43px;bottom:-45px;
+    }
+    .goal span{color:var(--teal);font-size:.8rem;font-weight:900;letter-spacing:.12em}
+    .goal h3{font-size:2rem;margin:.7rem 0}
+    .goal p{color:#9fb0bd;margin:0}
+    .goal:hover,.goal.selected{border-color:var(--teal);transform:translateY(-2px)}
+    .test-panel{
+      display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:stretch;
+      background:var(--paper);color:#071018;padding:2.2rem;
+    }
+    .test-panel h2{font-size:clamp(2.7rem,5vw,4.4rem)}
+    .test-panel p{color:#42545e}
+    .test-result{
+      display:flex;flex-direction:column;justify-content:center;padding:1.8rem;
+      background:#102a43;color:white;
+    }
+    .test-result strong{font-size:1.65rem;color:var(--teal);text-transform:uppercase}
+    .test-result small{color:#a9bac5;margin-top:.75rem}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+    .feature{padding:1.6rem;background:#0b1b27;border:1px solid var(--line)}
+    .feature b{display:block;color:var(--teal);font-size:.78rem;letter-spacing:.13em}
+    .feature h3{font-size:1.85rem;margin:.75rem 0}
+    .feature p{color:#9fb0bd;margin:0}
+    .buy-area{padding-top:30px;padding-bottom:110px}
+    .buy-card{
+      display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;background:#0c2030;
+      border:1px solid var(--line);padding:3rem;
+    }
+    .buy-card h2{font-size:clamp(3rem,6vw,5rem)}
+    .buy-card ul{padding-left:1.1rem;color:#b8c7cf}
+    .buy-card li{margin:.55rem 0}
+    .price{
+      display:flex;flex-direction:column;justify-content:center;align-items:stretch;
+      background:var(--paper);color:#071018;padding:2rem;text-align:center;
+    }
+    .price span{font-size:.75rem;font-weight:900;letter-spacing:.12em}
+    .price strong{font-size:4.8rem;line-height:1;color:#08705f;margin:1rem 0}
+    .price small{color:#53656e;margin-top:1rem}
+    .faq{display:grid;grid-template-columns:.75fr 1.25fr;gap:3rem}
+    details{border-top:1px solid var(--line);padding:1.3rem 0}
+    summary{cursor:pointer;font-weight:900;text-transform:uppercase;font-size:1.05rem}
+    details p{color:#a9bac5}
+    footer{border-top:1px solid var(--line);padding-top:42px;padding-bottom:50px;color:#8598a4;font-size:.82rem}
+    .footer-brand{color:white;margin-bottom:1rem}
+    .toast{
+      position:fixed;left:50%;bottom:22px;transform:translate(-50%,25px);
+      max-width:min(92vw,620px);background:white;color:#071018;padding:1rem 1.2rem;
+      opacity:0;pointer-events:none;transition:.22s;box-shadow:0 20px 55px rgba(0,0,0,.45);
+      font-weight:800;z-index:50;
+    }
+    .toast.show{opacity:1;transform:translate(-50%,0)}
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr;padding-top:48px}
+      .visual{height:470px}
+      .program-card{right:50%;transform:translateX(50%) rotate(3deg)}
+      .goal-grid{grid-template-columns:1fr 1fr}
+      .features{grid-template-columns:1fr 1fr}
+      .test-panel,.buy-card,.faq{grid-template-columns:1fr}
+      .proof{grid-template-columns:1fr 1fr}
+    }
+    @media(max-width:600px){
+      .wrap{padding-left:18px;padding-right:18px}
+      .nav-links{display:none}
+      .nav .btn{display:none}
+      .hero{min-height:auto;padding-bottom:60px;gap:20px}
+      h1{font-size:clamp(3.25rem,17vw,4.7rem);line-height:.94}
+      .visual{height:430px}
+      .program-card{width:270px;min-height:370px;padding:27px}
+      .program-card h2{font-size:3rem}
+      .disc{width:350px;height:350px;right:-120px}
+      .proof,.goal-grid,.features{grid-template-columns:1fr}
+      section.block{padding-top:72px;padding-bottom:72px}
+      .test-panel,.buy-card{padding:1.45rem}
+      .price strong{font-size:4rem}
+      .hero-actions .btn{width:100%}
+      .proof div{padding:1rem}
+    }
+  </style>
+</head>
+<body>
+  <div class="announcement">CONSISTENCY BUILT <span>•</span> DIGITAL LAUNCH TEST <span>•</span> TRAINING FOR REAL LIFE</div>
+
+  <header class="wrap nav">
+    <a class="brand" href="#top" aria-label="Consistency Built home">
+      <span class="mark">CB</span>
+      <span>CONSISTENCY BUILT</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#goals">Your goal</a>
+      <a href="#inside">What is included</a>
+      <a href="#buy">Starter plan</a>
+    </nav>
+    <a class="btn btn-outline" href="#buy">View plan</a>
+  </header>
+
+  <main id="top">
+    <section class="wrap hero">
+      <div class="hero-copy">
+        <p class="eyebrow">FLEXIBLE • PRACTICAL • BUILT AROUND REAL LIFE</p>
+        <h1>TRAINING THAT<br><span>WORKS FOR</span><br>REAL LIFE.</h1>
+        <p>Consistency Built is not tied to one workout style. Tell us what you want, and help shape the programs we build next.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#goals">Choose your goal</a>
+          <a class="btn btn-outline" href="#buy">See the starter plan</a>
+        </div>
+        <p class="micro">No face or personal identity is used on this launch page. The brand stays broad while the audience tells us what it wants.</p>
+      </div>
+      <div class="visual" aria-hidden="true">
+        <div class="disc"></div>
+        <div class="program-card">
+          <small>CONSISTENCY BUILT</small>
+          <h2>START.<br>TRAIN.<br><em>ADJUST.</em></h2>
+          <p>HOME • GYM • STRENGTH • CONDITIONING</p>
+          <div class="card-stripe"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof">
+      <div>NO ONE-SIZE-FITS-ALL CLAIMS</div>
+      <div>HOME OR GYM OPTIONS</div>
+      <div>BEGINNER-FRIENDLY START</div>
+      <div>BUILT TO EVOLVE</div>
+    </section>
+
+    <section class="wrap block" id="goals">
+      <div class="heading">
+        <p class="eyebrow">HELP SHAPE WHAT COMES NEXT</p>
+        <h2>What are you looking for?</h2>
+        <p>Choose the closest answer. This first launch is a feeler, so every click helps show which program people actually want.</p>
+      </div>
+
+      <div class="goal-grid">
+        <button class="goal" data-goal="Get stronger">
+          <span>01</span><h3>Get Stronger</h3><p>Build strength, confidence, and better movement.</p>
+        </button>
+        <button class="goal" data-goal="Lose weight">
+          <span>02</span><h3>Lose Weight</h3><p>Use practical training and everyday habits.</p>
+        </button>
+        <button class="goal" data-goal="Train at home">
+          <span>03</span><h3>Train at Home</h3><p>Use bodyweight, bands, dumbbells, or household items.</p>
+        </button>
+        <button class="goal" data-goal="Train at a gym">
+          <span>04</span><h3>Train at a Gym</h3><p>Use machines, free weights, and cardio equipment.</p>
+        </button>
+      </div>
+    </section>
+
+    <section class="wrap block">
+      <div class="test-panel">
+        <div>
+          <p class="eyebrow">MARKET TEST</p>
+          <h2>We listen before we build.</h2>
+          <p>The brand stays flexible. The first full programs will be based on what visitors choose, ask about, and buy—not guesses.</p>
+        </div>
+        <div class="test-result">
+          <span>Your selection</span>
+          <strong id="selectedGoal">Choose a goal above</strong>
+          <small>When analytics is connected, this click can be counted in the daily progress report.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block" id="inside">
+      <div class="heading">
+        <p class="eyebrow">FIRST DIGITAL PRODUCT</p>
+        <h2>A practical starting point.</h2>
+        <p>The starter plan is one product under the broader Consistency Built brand. Future products can use completely different training styles.</p>
+      </div>
+      <div class="features">
+        <article class="feature"><b>01</b><h3>30-Day Calendar</h3><p>A clear schedule for training, cardio, recovery, and review.</p></article>
+        <article class="feature"><b>02</b><h3>Flexible Exercises</h3><p>Choose home or gym variations based on equipment and ability.</p></article>
+        <article class="feature"><b>03</b><h3>Controlled Progress</h3><p>Add repetitions, resistance, sets, or time without rushing form.</p></article>
+        <article class="feature"><b>04</b><h3>Simple Cardio</h3><p>Walking-first options plus bike, treadmill, elliptical, or pool choices.</p></article>
+        <article class="feature"><b>05</b><h3>Food Framework</h3><p>General meal-building guidance without a crash diet.</p></article>
+        <article class="feature"><b>06</b><h3>Weekly Review</h3><p>Track what was completed and adjust the next week honestly.</p></article>
+      </div>
+    </section>
+
+    <section class="wrap buy-area" id="buy">
+      <div class="buy-card">
+        <div>
+          <p class="eyebrow">DIGITAL STARTER PLAN</p>
+          <h2>30-Day Starter Training Plan</h2>
+          <ul>
+            <li>Home and gym exercise choices</li>
+            <li>Strength, cardio, recovery, and tracking</li>
+            <li>Beginner-friendly progression</li>
+            <li>Instant PDF delivery after checkout</li>
+            <li>One-time purchase</li>
+          </ul>
+        </div>
+        <div class="price">
+          <span>LAUNCH PRICE</span>
+          <strong>$19.99</strong>
+          <button class="btn btn-primary" id="buyButton" type="button">Buy the workout</button>
+          <small>Secure checkout and instant delivery through Payhip.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block faq">
+      <div class="heading">
+        <p class="eyebrow">QUESTIONS</p>
+        <h2>Before starting.</h2>
+      </div>
+      <div>
+        <details><summary>Is Consistency Built one training style?</summary><p>No. It is the overall brand and philosophy. Individual programs may use different methods, schedules, equipment, or goals.</p></details>
+        <details><summary>Do customers need a gym?</summary><p>No. The starter plan includes home and gym substitutions.</p></details>
+        <details><summary>Are results guaranteed?</summary><p>No. Results vary by consistency, effort, starting point, food choices, recovery, health, and other factors.</p></details>
+        <details><summary>Is this personalized medical advice?</summary><p>No. It is general adult fitness education. Anyone with medical concerns, pregnancy, recent surgery, injury, or unusual symptoms should consult an appropriate qualified professional.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <div class="brand footer-brand"><span class="mark">CB</span><span>CONSISTENCY BUILT</span></div>
+    <p>Training that works for real life.</p>
+    <p>General educational content only. Results vary. Stop exercising and seek appropriate care for chest pain, fainting, severe shortness of breath, sudden weakness, or unusual pain.</p>
+    <p>© 2026 Consistency Built.</p>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const CONFIG = {
+      checkoutUrl: "https://payhip.com/b/L6VeF",
+      gaMeasurementId: ""
+    };
+
+    const toast = document.getElementById("toast");
+    const selectedGoal = document.getElementById("selectedGoal");
+
+    function showToast(message){
+      toast.textContent = message;
+      toast.classList.add("show");
+      clearTimeout(window.toastTimer);
+      window.toastTimer = setTimeout(() => toast.classList.remove("show"), 3200);
+    }
+
+    function trackEvent(name, parameters = {}){
+      if (typeof window.gtag === "function"){
+        window.gtag("event", name, parameters);
+      }
+      console.log("Tracked:", name, parameters);
+    }
+
+    document.querySelectorAll(".goal").forEach(button => {
+      button.addEventListener("click", () => {
+        document.querySelectorAll(".goal").forEach(item => item.classList.remove("selected"));
+        button.classList.add("selected");
+        const goal = button.dataset.goal;
+        selectedGoal.textContent = goal;
+        trackEvent("goal_selected", { goal });
+        showToast("Selection recorded for this preview: " + goal);
+      });
+    });
+
+    document.getElementById("buyButton").addEventListener("click", () => {
+      trackEvent("buy_button_clicked", { product: "30-Day Starter Training Plan", price: 19.99 });
+      window.location.href = CONFIG.checkoutUrl;
+    });
+  </script>
+</body>
+</html>
